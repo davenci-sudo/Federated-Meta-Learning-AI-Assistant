@@ -111,7 +111,7 @@ Open the third terminal:
 
 ```powershell
 cd C:\UMAR-Federated-Meta-Learning-AI-Assistant\frontend\react-app
-npm run dev
+npm run dev -- --host 127.0.0.1
 ```
 
 ### 4. Open ORION
