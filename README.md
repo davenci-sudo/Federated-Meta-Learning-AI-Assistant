@@ -56,12 +56,12 @@ pip install -r requirements.txt
 ## Running the Backend
 
 ```bash
-uvicorn backend.main:app --reload
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8001
 ```
 
 Open the API documentation:
 
-http://127.0.0.1:8000/docs
+http://127.0.0.1:8001/docs
 
 ## Current Development Status
 The project is under development. The MAML-based personalization module has been implemented with synthetic user preference data and connected to a FastAPI endpoint. Federated integration and real-user preference learning are ongoing development tasks.
@@ -71,3 +71,57 @@ The project is under development. The MAML-based personalization module has been
 
 **Repository:** [GitHub Repository](https://github.com/arjunthorat433-netizen/Federated-Meta-Learning-AI-Assistant)
 
+## Quick Start (Windows - ORION)
+
+Use three separate PowerShell terminals.
+
+### 1. Start Ollama
+
+If Ollama is not already running, open the first terminal:
+
+```powershell
+ollama serve
+```
+
+Check that the required model is installed:
+
+```powershell
+ollama list
+```
+
+Required model: `qwen2.5:3b`
+
+### 2. Start the Backend
+
+Open the second terminal:
+
+```powershell
+cd C:\UMAR-Federated-Meta-Learning-AI-Assistant
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8001
+```
+
+Backend: http://127.0.0.1:8001
+
+API documentation: http://127.0.0.1:8001/docs
+
+### 3. Start the React Frontend
+
+Open the third terminal:
+
+```powershell
+cd C:\UMAR-Federated-Meta-Learning-AI-Assistant\frontend\react-app
+npm run dev
+```
+
+### 4. Open ORION
+
+Open http://localhost:5173 in your browser.
+
+### Important Notes
+
+- Keep all three services running while using ORION.
+- Do not close their terminals while using ORION.
+- Conversations and personal memories are stored in `data\conversations.db`.
+- Never delete the `data` folder or database.
+- If Ollama is already running, do not start another instance.
