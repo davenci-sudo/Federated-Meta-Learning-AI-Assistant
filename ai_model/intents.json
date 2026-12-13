@@ -1,0 +1,52 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "how are you"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi! I'm your AI assistant. How can I help you?",
+        "Hello! What would you like to know?"
+      ]
+    },
+    {
+      "tag": "reminder",
+      "patterns": [
+        "remind me",
+        "set a reminder",
+        "create a reminder",
+        "I need a reminder",
+        "reminder"
+      ],
+      "responses": [
+        "Sure! I can help you organize a reminder.",
+        "Okay! Tell me what you want to remember.",
+        "Sure! What would you like me to remind you about?"
+      ]
+    },
+    {
+      "tag": "planning",
+      "patterns": [
+        "help me plan",
+        "make a plan",
+        "create a plan",
+        "plan my day",
+        "planning",
+        "help me organize"
+      ],
+      "responses": [
+        "Sure! I can help you create a plan.",
+        "Absolutely! Let's organize your tasks step by step.",
+        "Sure! Tell me what you want to plan."
+      ]
+    }
+  ]
+}

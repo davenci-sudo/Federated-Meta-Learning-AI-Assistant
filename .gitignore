@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.pkl
+.env
+data/
+datasets/
+
+# Keep required trained models in the repository
+!models/
+!models/federated_global_model.pt
+!models/preference_maml.pt
+!ai_model/models/
+!ai_model/models/ai_model.pkl
+
+# Exclude generated reports
+integration_report.txt
+project_code_report.txt
+
+# Exclude private feedback data
+data/
